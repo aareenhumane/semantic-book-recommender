@@ -1,0 +1,5 @@
+/.venv
+/data
+/metrics_report.json
+/requirements.txt
+/__pycache__
